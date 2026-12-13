@@ -1,0 +1,8 @@
+unitree_g1/
+g1_model.xml
+__pycache__/
+*.pyc
+.venv/
+logs/
+runs/
+*_tensorboard/
